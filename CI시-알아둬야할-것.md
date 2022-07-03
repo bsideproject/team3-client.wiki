@@ -1,0 +1,5 @@
+NCP 서버의 세팅이 필요함.
+
+- NCP에서 ufw 를 통해 서비스하는 방화벽 포트를 열어야 한다.
+- NCP Docker Registry 에 로그인을 해야 한다.
+- github actions의 원격 shell 기능을 사용하기 위해서는, ssh key를 생성하여 public key를 서버에 저장해야 한다. (see: https://github.com/appleboy/ssh-action#setting-up-a-ssh-key)
