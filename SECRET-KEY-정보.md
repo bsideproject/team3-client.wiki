@@ -1,0 +1,7 @@
+- AWS_ACCESS_KEY_ID: Secret Access Key와 함께 NCP 사용시 두루 쓰이는 키
+- AWS_SECRET_ACCESS_KEY: Access Key Id와 함께 NCP 사용시 두루 쓰이는 키
+- SSH_HOST: CI시 원격 쉘 접속을 위한 호스트
+- SSH_KEY: CI시 원격 쉘에 전달할 SSH Private Key
+- SSH_PASSWORD: CI시 원격쉘에 접속할 비밀번호(사용하지 않음)
+- SSH_PORT: CI시 원격 쉘에 접속할 포트
+- SSH_USERNAME: CI시 원격 쉘에 접속할 아이디
